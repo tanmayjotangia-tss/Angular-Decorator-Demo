@@ -8,4 +8,7 @@ import { Component, signal } from '@angular/core';
 })
 export class App {
   protected readonly title = signal('decoratorDemo');
+  receivePlayerName(playerName: string) {
+    console.log('Player Name received from child component : ', playerName);
+  }
 }
